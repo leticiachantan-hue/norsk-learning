@@ -1,72 +1,67 @@
+TUESDAY · YOUR NORWEGIAN JOURNEY
+God morgen.
+A little Norwegian every day makes a difference.
 
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Norsk Learning</title>
-<style>
-body {
-  font-family: Arial, sans-serif;
-  background: #f3f6f5;
-  text-align: center;
-  padding: 30px 15px;
-}
-main {
-  max-width: 420px;
-  margin: auto;
-  background: white;
-  padding: 30px;
-  border-radius: 20px;
-}
-h1 { color: #174b40; }
-.word { font-size: 38px; margin: 30px; }
-button {
-  padding: 12px 22px;
-  margin: 8px;
-  border: 0;
-  border-radius: 10px;
-  background: #176b57;
-  color: white;
-  font-size: 16px;
-}
-#answer { font-size: 20px; }
-</style>
-</head>
-<body>
-<main>
-  <h1>🇳🇴 Norsk Learning</h1>
-  <p>Learn Norwegian every day</p >
-  <div class="word" id="word">Hei</div>
-  <div id="answer">点击查看中文意思</div>
-  <button onclick="showAnswer()">查看释义</button>
-  <button onclick="nextWord()">下一个</button>
-</main>
+L
+Study streak
+✦
+3 days
+Keep your rhythm going
+Words learned
+Aa
+12
+Build your vocabulary
+Today's study time
+◷
+10 min
+Your daily learning habit
+Continue learning
+All courses ↗
+A1 · UNIT 01
+Hei! Hyggelig å møte deg.
+Greetings & Introductions · 15 min
+Continue lesson  →
+01
+Greetings & Introductions
+Hei, takk, jeg heter …
+In progress
+02
+Numbers & Time
+Numbers, dates and the clock
+Locked
+03
+Family & People
+Family members and descriptions
+Locked
+Daily goal
+✧
+2 / 5 activities
+40%
+You're making steady progress. Keep it up!
 
-<script>
-const words = [
-  {no:"Hei", zh:"你好", en:"Hello"},
-  {no:"Takk", zh:"谢谢", en:"Thank you"},
-  {no:"Vann", zh:"水", en:"Water"},
-  {no:"Bok", zh:"书", en:"Book"},
-  {no:"Hus", zh:"房子", en:"House"}
-];
+Daily target
+5 activities
+Word of the day
+VOCABULARY
+hyggelig
+/ˈhʏɡːəlɪ/ · adjective
+Tap “Reveal meaning” to learn this word.
+🔊 Listen
+Reveal meaning
+Next word →
+Explore skills
+View all ↗
+📖
+Vocabulary
+Words & expressions
+✍️
+Grammar
+Build clear sentences
+🎧
+Listening
+Train your ear
+💬
+Speaking
+Speak with confidence
+NORSK LANGUAGE STUDIO · Learn at your own pace.
 
-let index = 0;
-
-function showAnswer() {
-  const w = words[index];
-  document.getElementById("answer").innerText =
-    w.zh + " / " + w.en;
-}
-
-function nextWord() {
-  index = (index + 1) % words.length;
-  document.getElementById("word").innerText =
-    words[index].no;
-  document.getElementById("answer").innerText =
-    "点击查看中文意思";
-}
-</script>
-</body>
-</html>
